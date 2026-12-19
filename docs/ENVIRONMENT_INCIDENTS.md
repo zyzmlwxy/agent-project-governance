@@ -8,6 +8,8 @@
 | --- | --- | --- | --- | --- | --- |
 | （首次故障时填写） | | | | | |
 
+<!-- 仅供 APG 模板库维护者检索，初始化目标项目时省略本注释。ENV-APG-0001 | Codex | Linux / Git 2.56.1 | 2026-12-19 08:53 UTC | git ls-remote 证书链验证失败，改用 GitHub 连接器读取成功，证书原因未确认。详见 https://github.com/zyzmlwxy/agent-project-governance/issues/1 -->
+
 ## 故障记录模板
 
 ### ENV-0001：简要标题（示例编号，实际需查重分配）

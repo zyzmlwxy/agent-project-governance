@@ -1,9 +1,10 @@
-# Agent Project Governance (APG) · v1.2.5
+# Agent Project Governance (APG) · v1.2.6
 
 A reusable, GitHub Issue-first governance template for local projects and AI agents.
 
 ## Principles
 - GitHub Issues are the canonical task register; **verified remote Git commits and PRs are mandatory for all shareable project deliverables**.
+- New software projects default to **Rust** unless explicitly specified otherwise. Existing projects keep their languages.
 - One active execution agent per task; sequential handoffs must be explicit.
 - New agents recover context from repository evidence, not chat memory.
 - Verification and deployment approvals are risk-based.
@@ -12,7 +13,7 @@ A reusable, GitHub Issue-first governance template for local projects and AI age
 
 ## Quick start
 1. Copy this template into a project.
-2. Set the project prefix, permissions and environment in `docs/PROJECT_RULES.md`.
+2. Record the language and its basis, project prefix, permissions and environment in `docs/PROJECT_RULES.md`.
 3. Fill `docs/PROJECT_STATUS.md`, `docs/AI_HANDOFF.md`, and private-path contract.
 4. Read `AGENTS.md` before any agent work.
 5. Create tasks in GitHub Issues, search for duplicates, link branches/PRs and evidence.
@@ -31,7 +32,7 @@ A reusable, GitHub Issue-first governance template for local projects and AI age
 ## Scope
 This is a starter template, not a complete automation system. Protected task-ID allocation, duplicate detection and full secret scanning are roadmap items. The bundled CI performs only basic checks.
 
-Version: 1.2.5. Project copies are updated through reviewed changes, not automatic overwrites.
+Version: 1.2.6. Project copies are updated through reviewed changes, not automatic overwrites.
 
 ## One-link adoption and agent switching
 
