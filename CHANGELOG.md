@@ -36,3 +36,7 @@
 - Make the remote Git repository the authoritative development baseline and require commit, push and read-back verification of all shareable deliverables.
 - Add explicit local / pushed-unmerged / merged / sync-blocked statuses, plus handoff and project-status fields.
 - Clarify that Git synchronization never permits secret disclosure, unapproved writes, or premature new-issue creation.
+
+## 1.2.6
+- Default new software projects to Rust unless another language is explicitly specified.
+- Record the language and its basis during initialization so later agents preserve the decision and existing projects keep their languages.

@@ -1,4 +1,4 @@
-<!-- APG-MANAGED: schema=1 version=1.2.5 -->
+<!-- APG-MANAGED: schema=1 version=1.2.6 -->
 # APG bootstrap and resume
 
 For a target project URL, follow [BOOTSTRAP.md](BOOTSTRAP.md). For an initialized project, follow its own root AGENTS.md, manifest, security and task-selection rules. Do not assume central repository permissions apply to target repositories.
@@ -11,6 +11,9 @@ For a target project URL, follow [BOOTSTRAP.md](BOOTSTRAP.md). For an initialize
 3. Read `docs/LOCAL_PRIVATE.md` and check local private files without exposing their contents.
 4. Before any implementation, search duplicate Issues/PRs and existing code.
 5. Summarize confirmed state, uncertainty, current task, plan and permissions.
+
+## Project language
+Use **Rust** as the primary language for a new software project unless the user or approved project requirements explicitly specify another language. Record the choice and its basis in `docs/PROJECT_RULES.md`. On adoption or resume, preserve the existing project language and read that record before coding. Adding APG alone does not authorize scaffolding or migration.
 
 ## Source of truth
 - **Mandatory**: follow `.agent/GIT_SOURCE_OF_TRUTH.md` throughout development. Every non-secret in-scope source file and deliverable must be committed, pushed and independently verified on the authorized project Git remote before being reported as delivered; local-only edits, commits, ZIPs or chat output are not durable delivery.
